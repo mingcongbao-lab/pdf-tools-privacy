@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Tools Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f5f7fa; --card: #fff; --text: #182436; --muted: #49596e; --accent: #075ab0; --line: #d4dce7; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101625; --card: #192235; --text: #f1f5fb; --muted: #c2cee0; --accent: #a0ccff; --line: #45546b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.65 system-ui, sans-serif; }
+  main { max-width: 50rem; margin-inline: auto; padding: clamp(1rem, 5vw, 3rem); }
+  header { padding-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
+  h1, h2 { line-height: 1.2; text-wrap: balance; }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 1rem; }
+  h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); margin: 0; }
+  dl { color: var(--muted); margin: 0; }
+  dt { font-weight: 650; }
+  dd { margin: 0 0 .5rem; }
+  nav { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; margin-top: 1.5rem; padding: 1rem 1.25rem; }
+  nav ol { margin: .5rem 0 0; }
+  ol, ul { padding-inline-start: 1.5rem; }
+  li + li { margin-top: .5rem; }
+  section { margin-top: 2rem; scroll-margin-top: 1rem; }
+  a { color: var(--accent); text-underline-offset: .17em; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  code, dd { overflow-wrap: anywhere; }
+  @media print { :root { color-scheme: light; --bg: white; --card: white; --text: black; --muted: black; --accent: black; --line: #aaa; } main { padding: 0; } nav { display: none; } h2 { break-after: avoid; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>PDF Tools Privacy Policy</h1>
+  <dl>
+    <dt>Scope</dt><dd>PDF Tools for Android (<code>com.lumivolab.pdftools</code>)</dd>
+    <dt>Developer</dt><dd>Lumivo Lab</dd>
+    <dt>Privacy contact email</dt><dd><a href="mailto:support@lumivolab.com">support@lumivolab.com</a></dd>
+    <dt>Effective date</dt><dd><time datetime="2026-12-19">2026-12-19</time></dd>
+  </dl>
+</header>
+<nav aria-label="On this page">
+  <strong>On this page</strong>
+  <ol>
+    <li><a href="#documents">How We Handle Documents and Signatures</a></li>
+    <li><a href="#third-party-services">Third-Party Services and Transfers You Initiate</a></li>
+    <li><a href="#permissions">Permissions and Security</a></li>
+    <li><a href="#retention">Retention, Deletion, and Your Choices</a></li>
+    <li><a href="#updates">Changes to This Policy</a></li>
+  </ol>
+</nav>
+<section id="documents">
+<h2>1. How We Handle Documents and Signatures</h2>
+<p>PDF Tools does not require an account or sign-in. The app uses the Android file picker to access the PDFs, images, and other supported files you select. It can also receive PDFs that you open or share from other apps. Reading, editing, file conversion, merging, splitting, form filling, signing, optical character recognition (OCR), and in-app translation of entire documents all take place on your device. We do not offer cloud syncing for documents or upload document text, page images, or processing results to our servers to perform these functions.</p>
+<p>The document library may store imported copies, generated documents, bookmarks, reading progress, and settings in the app's private storage. When you unlock a password-protected PDF, the library stores an <strong>unlocked copy</strong> without modifying the original file. Files exported to your device's Downloads folder or another location are stored and accessed according to the rules of that location.</p>
+<p>Reusable signatures and initials are stored in the app's private storage and are excluded from Android system backups and device transfers under the app's backup configuration. This exclusion applies only to saved signature and initials assets, <strong>not to PDFs that already contain a signature</strong>. If system backup or device transfer is enabled, Android may back up or transfer documents in the library and other eligible app data, depending on your device, system settings, and backup service.</p>
+</section>
+<section id="third-party-services">
+<h2>2. Third-Party Services and Transfers You Initiate</h2>
+<ul>
+  <li><strong>Google ML Kit and Google Play services.</strong> PDF Tools uses Google ML Kit for OCR, language identification, document scanning, and in-app document translation. When you scan a document, the camera is accessed through an interface provided by Google Play services; PDF Tools itself does not request camera permission. Recognition and translation inputs and outputs are processed on your device and are not sent to Google's servers as part of that processing. An internet connection may be needed to download models the first time you use certain features or languages. Google SDKs may also send device and app version information, installation or device identifiers, and performance, error, and usage metrics to Google. Depending on the feature, these metrics may include image format and size, detected languages, or selected translation languages. Google uses this information to diagnose problems and maintain and improve its services. See the <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms &amp; Privacy</a> and <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</li>
+  <li><strong>Firebase Crashlytics.</strong> Automatic crash reporting is enabled in the release version. The SDK sends information such as crash stack traces, exception details, crash timestamps, app versions, device models, operating system versions, and installation identifiers to Google Firebase over HTTPS so we can diagnose and fix issues. This is not a document upload feature and does not send files as attachments. According to the <a href="https://firebase.google.com/support/privacy">Firebase privacy documentation</a>, Crashlytics retains crash stack traces and associated identifiers for 90 days before beginning to remove them from live and backup systems. Google may process this data on infrastructure in other countries or regions.</li>
+  <li><strong>Web search, web translation, dictionaries, read-aloud, and sharing.</strong> When you choose to use web search or web translation, the selected text may be sent to Google as part of the query. This is separate from on-device translation of entire documents within the app. If you use an external dictionary, the selected text is passed to the dictionary app you choose. When you use read-aloud, the text is passed to the text-to-speech engine configured in Android; some engines or voices may require an internet connection. When you use Android sharing, files or text are passed to the app or recipient you select. When you copy text, it is placed on the system clipboard. External services handle data they receive according to their own privacy policies.</li>
+</ul>
+<p>We do not sell personal information or use your document content for targeted advertising.</p>
+</section>
+<section id="permissions">
+<h2>3. Permissions and Security</h2>
+<p>The app uses Android's file picker and sharing features to access selected files. On Android 8 and 9, storage permission may be needed to save converted files to the public Downloads folder. Notifications display background read-aloud status and playback controls. You can manage notification permissions in your system settings. The app uses internet access to download models, support SDK communications, and send crash reports.</p>
+<p>The app uses Android's private storage to protect the document library and grants receiving apps read access to the copies you choose to share. The Firebase and ML Kit diagnostic data described above is transmitted over HTTPS. Copies that are exported, shared, or backed up by the system are no longer protected solely by the app's private storage. If you want to encrypt a shared copy, enable password protection where that option is available.</p>
+</section>
+<section id="retention">
+<h2>4. Retention, Deletion, and Your Choices</h2>
+<ul>
+  <li><strong>Data on your device:</strong> Library copies and local settings remain on your device until you delete the relevant content or clear the app's storage. You can delete files from the document library, remove saved signatures or initials in Settings, and remove downloaded translation models from the translation screen. You can also remove the app's private data from your device by clearing its storage in Android settings or uninstalling the app.</li>
+  <li><strong>Other copies:</strong> Deleting a library file or uninstalling the app does not delete the original file, files exported to public folders, copies kept by recipients, or existing system backups. Manage these copies through your file manager, the receiving app, or your backup service, as appropriate.</li>
+  <li><strong>Server-side diagnostics and contact information:</strong> Clearing local data does not delete diagnostic reports that have already been sent. See Section 2 for Crashlytics retention. Google handles ML Kit metrics in accordance with its privacy policy. If you email us, we use your email address and the contents of your message to respond to your request and retain them only as long as necessary to handle the request and comply with applicable legal obligations. Please do not include sensitive documents, passwords, or signature assets in your email.</li>
+</ul>
+<p>To ask about how we handle data, request access to, correction of, or deletion of information about you, or exercise other rights under applicable law, contact us at the privacy email address at the top of this policy. We will handle your request in accordance with applicable law and explain any technical or legal limitations.</p>
+</section>
+<section id="updates">
+<h2>5. Changes to This Policy</h2>
+<p>If our data practices change, we will post the updated policy on this page and revise its effective date. Where required by applicable law, we will provide separate notice or request your consent.</p>
+</section>
+</main>
+</body>
+</html>
